@@ -16,7 +16,7 @@ using static DataAccessLibrary.DBAccessDapperHelper;
 namespace ECOLLECTION.V1.BLL
 {
 
-
+   // ss
     public class ECollectionManager
     {
         DBAccessDapperHelper dBAccessDapperHelper;
