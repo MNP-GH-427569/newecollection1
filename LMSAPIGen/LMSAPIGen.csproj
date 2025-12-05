@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk.Web" ToolsVersion="15.0">
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetFramework>netcoreapp2.1</TargetFramework>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <StartupObject>LMSAPIGen.Program</StartupObject>
+    <LangVersion>7.1</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="keys\**" />
+    <Compile Remove="RSA\**" />
+    <Content Remove="keys\**" />
+    <Content Remove="RSA\**" />
+    <EmbeddedResource Remove="keys\**" />
+    <EmbeddedResource Remove="RSA\**" />
+    <None Remove="keys\**" />
+    <None Remove="RSA\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="V1\BLL\APIClassManager.cs" />
+    <Compile Remove="V1\BLL\BranchMasterRepository.cs" />
+    <Compile Remove="V1\BLL\CommonMasterRepository.cs" />
+    <Compile Remove="V1\BLL\CountryRepository.cs" />
+    <Compile Remove="V1\BLL\FormFieldRangeManager.cs" />
+    <Compile Remove="V1\BLL\IBranchMasterRepository.cs" />
+    <Compile Remove="V1\BLL\ICommonMasterRepository.cs" />
+    <Compile Remove="V1\BLL\ICountryRepository.cs" />
+    <Compile Remove="V1\BLL\IEMICalculatorRepository.cs" />
+    <Compile Remove="V1\BLL\IHolidayMasterRepository.cs" />
+    <Compile Remove="V1\BLL\IIRRCalculatorRepository.cs" />
+    <Compile Remove="V1\Controllers\APIClassController.cs" />
+    <Compile Remove="V1\Controllers\CountryController.cs" />
+    <Compile Remove="V1\Controllers\FormFieldRangeController.cs" />
+    <Compile Remove="V1\Controllers\InstallmentPendingController.cs" />
+    <Compile Remove="V1\Controllers\LoanSearchController.cs" />
+    <Compile Remove="V1\Controllers\PaymentModeController.cs" />
+    <Compile Remove="V1\Controllers\PendingChargeController.cs" />
+    <Compile Remove="V1\Controllers\ProposalInternalScoreController.cs" />
+    <Compile Remove="V1\Models\Properties\ProposalInternalScoreProperties.cs" />
+    <Compile Remove="V1\Models\Request\ProposalInternalScoreRequest.cs" />
+    <Compile Remove="V1\Models\Request\VerifyLoginOTPRequest.cs" />
+    <Compile Remove="V1\Models\Response\ProposalInternalScoreResponse.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="V1\BLL\" />
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.App" Version="2.1.1" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="2.1.9" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="3.0.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="4.5.0" />
+    <PackageReference Include="System.Reflection.Emit" Version="4.3.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\APIBaseClassLibrary\APIBaseClassLibrary.csproj" />
+    <ProjectReference Include="..\DataAccessLibrary\DataAccessLibrary.csproj" />
+    <ProjectReference Include="..\GlobalValues\GlobalValues.csproj" />
+  </ItemGroup>
+</Project>

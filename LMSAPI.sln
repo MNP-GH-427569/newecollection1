@@ -1,0 +1,90 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.645
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LMSAPI", "LMSAPI\LMSAPI.csproj", "{3D5E7FCC-FA9D-4A6A-8F03-F0412B4463B3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "APIBaseClassLibrary", "APIBaseClassLibrary\APIBaseClassLibrary.csproj", "{72E875FC-84BE-4138-ABAB-5CCFA057D272}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DataAccessLibrary", "DataAccessLibrary\DataAccessLibrary.csproj", "{C52186DB-D63A-47A1-BB18-848D0D1AA90C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GlobalValues", "GlobalValues\GlobalValues.csproj", "{9AC06C16-A197-4D6A-B749-650D82EC0A4E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LMSAPIGen", "LMSAPIGen\LMSAPIGen.csproj", "{94A55B37-ABFA-45CD-8F03-961F06D01856}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D3C7D59B-D62C-4B34-962C-D794EE6E3A98}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ECOLLECTION", "ECOLLECTION\ECOLLECTION.csproj", "{C6494093-C6B4-4F8D-9ADA-E4C30CE0AE3C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ECOLLECTIONPUBLIC", "ECOLLECTIONPUBLIC\ECOLLECTIONPUBLIC.csproj", "{8931A1A6-918A-401F-9DDD-5561D6DC363E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3D5E7FCC-FA9D-4A6A-8F03-F0412B4463B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D5E7FCC-FA9D-4A6A-8F03-F0412B4463B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D5E7FCC-FA9D-4A6A-8F03-F0412B4463B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D5E7FCC-FA9D-4A6A-8F03-F0412B4463B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72E875FC-84BE-4138-ABAB-5CCFA057D272}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72E875FC-84BE-4138-ABAB-5CCFA057D272}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72E875FC-84BE-4138-ABAB-5CCFA057D272}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72E875FC-84BE-4138-ABAB-5CCFA057D272}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C52186DB-D63A-47A1-BB18-848D0D1AA90C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C52186DB-D63A-47A1-BB18-848D0D1AA90C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C52186DB-D63A-47A1-BB18-848D0D1AA90C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C52186DB-D63A-47A1-BB18-848D0D1AA90C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9AC06C16-A197-4D6A-B749-650D82EC0A4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AC06C16-A197-4D6A-B749-650D82EC0A4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AC06C16-A197-4D6A-B749-650D82EC0A4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AC06C16-A197-4D6A-B749-650D82EC0A4E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94A55B37-ABFA-45CD-8F03-961F06D01856}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94A55B37-ABFA-45CD-8F03-961F06D01856}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94A55B37-ABFA-45CD-8F03-961F06D01856}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94A55B37-ABFA-45CD-8F03-961F06D01856}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6494093-C6B4-4F8D-9ADA-E4C30CE0AE3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6494093-C6B4-4F8D-9ADA-E4C30CE0AE3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6494093-C6B4-4F8D-9ADA-E4C30CE0AE3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6494093-C6B4-4F8D-9ADA-E4C30CE0AE3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8931A1A6-918A-401F-9DDD-5561D6DC363E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8931A1A6-918A-401F-9DDD-5561D6DC363E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8931A1A6-918A-401F-9DDD-5561D6DC363E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8931A1A6-918A-401F-9DDD-5561D6DC363E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4D27AABB-1C87-4645-AB89-19C18A057EBF}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 8
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://mcdc-dev-01:8080/tfs/mactech
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = APIBaseClassLibrary\\APIBaseClassLibrary.csproj
+		SccProjectName1 = APIBaseClassLibrary
+		SccLocalPath1 = APIBaseClassLibrary
+		SccProjectUniqueName2 = DataAccessLibrary\\DataAccessLibrary.csproj
+		SccProjectName2 = DataAccessLibrary
+		SccLocalPath2 = DataAccessLibrary
+		SccProjectUniqueName3 = GlobalValues\\GlobalValues.csproj
+		SccProjectName3 = GlobalValues
+		SccLocalPath3 = GlobalValues
+		SccProjectUniqueName4 = LMSAPI\\LMSAPI.csproj
+		SccProjectName4 = LMSAPI
+		SccLocalPath4 = LMSAPI
+		SccProjectUniqueName5 = LMSAPIGen\\LMSAPIGen.csproj
+		SccProjectName5 = LMSAPIGen
+		SccLocalPath5 = LMSAPIGen
+		SccProjectUniqueName6 = ECOLLECTIONPUBLIC\\ECOLLECTIONPUBLIC.csproj
+		SccProjectName6 = ECOLLECTIONPUBLIC
+		SccLocalPath6 = ECOLLECTIONPUBLIC
+		SccProjectUniqueName7 = ECOLLECTION\\ECOLLECTION.csproj
+		SccProjectName7 = ECOLLECTION
+		SccLocalPath7 = ECOLLECTION
+	EndGlobalSection
+EndGlobal
